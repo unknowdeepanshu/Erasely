@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+/debug
+/regression_output
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+/test/fixtures
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.venv/
+
+# Storage (temporary user files - never commit)
+storage/uploads/*
+storage/masks/*
+storage/results/*
+!storage/uploads/.gitkeep
+!storage/masks/.gitkeep
+!storage/results/.gitkeep
+# Model weights (large - download separately)
+models/
+*.pth
+*.zip
+
+# Logs
+*.log

@@ -1,0 +1,27 @@
+# AI Object Remover - Python backend dependencies
+# Python 3.11+
+
+# Web framework & server
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.0
+jinja2>=3.1.0
+
+# Image processing
+opencv-python-headless>=4.9.0
+pillow>=10.1.0
+numpy>=1.26.0
+
+# Session cookie signing
+itsdangerous>=2.2.0
+
+# Async file IO
+aiofiles>=23.1.0
+
+# Testing
+pytest>=8.0.0
+httpx>=0.25.0
+
+# LaMa inference (big-lama ONNX export). For GPU use onnxruntime-gpu instead.
+onnxruntime>=1.17

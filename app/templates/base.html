@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}AI Object Remover{% endblock %}</title>
+<meta name="description" content="{% block meta_description %}Remove unwanted objects from your photos with AI.{% endblock %}">
+<!-- Tailwind CSS via CDN/browser build: no Node, no build step required. -->
+<script src="https://cdn.tailwindcss.com"></script>
+{% block head_extra %}{% endblock %}
+</head>
+<body class="{% block body_class %}bg-white text-gray-900 antialiased{% endblock %}">
+{% block content %}{% endblock %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}AI Object Remover - Remove Unwanted Objects From Your Photos With AI{% endblock %}
+{% block meta_description %}Free AI object remover. Upload a photo, paint over unwanted people or objects, and remove them with LaMa AI image inpainting. No signup, no permanent storage.{% endblock %}
+{% block body_class %}bg-white text-gray-900 antialiased{% endblock %}
+{% block content %}
+<!-- Header -->
+<header class="sticky top-0 z-50 border-b border-gray-200 bg-white/90 backdrop-blur">
+  <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
+    <a href="/" class="mr-auto text-2xl font-extrabold tracking-tight">AI<span class="text-blue-600">Remover</span></a>
+    <nav id="navLinks" class="hidden items-center gap-5 text-sm font-medium text-gray-600 md:flex">
+      <a href="#how-it-works" class="hover:text-blue-600">How it works</a>
+      <a href="#features" class="hover:text-blue-600">Features</a>
+      <a href="#faq" class="hover:text-blue-600">FAQ</a>
+      <a href="/privacy" class="hover:text-blue-600">Privacy</a>
+      <a href="/terms" class="hover:text-blue-600">Terms</a>
+      <a href="/editor" class="rounded-lg bg-blue-600 px-4 py-2 font-semibold text-white hover:bg-blue-700">Start Editing</a>
+    </nav>
+    <button id="navToggle" type="button" aria-label="Toggle menu" class="rounded-md p-2 text-2xl leading-none md:hidden">&#9776;</button>
+  </div>
+  <nav id="mobileNav" class="hidden border-t border-gray-200 px-4 py-3 md:hidden">
+    <div class="flex flex-col gap-3 text-sm font-medium text-gray-700">
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/editor" class="rounded-lg bg-blue-600 px-4 py-2 text-center font-semibold text-white">Start Editing</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="mx-auto max-w-6xl px-4 pb-10 pt-14 text-center sm:px-6 sm:pt-20">
+  <h1 class="mx-auto max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Remove Unwanted Objects From Your Photos With AI</h1>
+  <p class="mx-auto mt-5 max-w-2xl text-lg text-gray-600">Paint over people, objects, or anything you don't want in your photo. LaMa AI reconstructs the background in seconds. Free to use &mdash; no signup, no accounts, no permanent storage.</p>
+  <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+    <a href="/editor" class="w-full rounded-xl bg-blue-600 px-7 py-3.5 text-base font-semibold text-white hover:bg-blue-700 sm:w-auto">Upload Image</a>
+    <a href="#how-it-works" class="w-full rounded-xl border border-blue-600 px-7 py-3.5 text-base font-semibold text-blue-600 hover:bg-blue-50 sm:w-auto">How it works</a>
+  </div>
+</section>
+
+<!-- AdSense placeholder: below hero. Replace data-ad-client/data-ad-slot with real IDs. -->
+<div class="mx-auto max-w-6xl px-4 sm:px-6" aria-label="Advertisement">
+  <p class="mb-2 text-center text-[11px] font-medium uppercase tracking-widest text-gray-400">Advertisement</p>
+  <div id="ads-below-hero" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" class="flex min-h-[250px] items-center justify-center rounded-xl border border-dashed border-gray-300 bg-gray-50 text-sm text-gray-400">
+    AdSense placeholder (below hero)
+    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
+  </div>
+</div>
+
+<!-- Before / After demo -->
+<section id="demo" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <h2 class="text-center text-3xl font-bold">Before &amp; After</h2>
+  <div class="mt-8 grid gap-5 md:grid-cols-2">
+    <figure class="overflow-hidden rounded-xl border border-gray-200 bg-white">
+      <figcaption class="border-b border-gray-200 bg-gray-50 px-4 py-2 text-sm font-semibold text-gray-600">Before</figcaption>
+      <img src="/static/images/demo-before.png" alt="Photo before removing the unwanted object" class="h-auto w-full" loading="lazy">
+    </figure>
+    <figure class="overflow-hidden rounded-xl border border-gray-200 bg-white">
+      <figcaption class="border-b border-gray-200 bg-gray-50 px-4 py-2 text-sm font-semibold text-gray-600">After</figcaption>
+      <img src="/static/images/demo-after.png" alt="Photo after AI object removal" class="h-auto w-full" loading="lazy">
+    </figure>
+  </div>
+  <p class="mt-4 text-center text-sm text-gray-500">Paint over the unwanted object, click Remove Object, and download the result.</p>
+</section>
+
+<!-- How it works -->
+<section id="how-it-works" class="bg-gray-50">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <h2 class="text-center text-3xl font-bold">How It Works</h2>
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+      <div class="rounded-xl border border-gray-200 bg-white p-6">
+        <div class="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-lg font-bold text-white">1</div>
+        <h3 class="text-lg font-semibold">Upload your photo</h3>
+        <p class="mt-2 text-sm leading-relaxed text-gray-600">Choose a JPG, JPEG, PNG or WebP image (up to 15 MB). One image at a time.</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-6">
+        <div class="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-lg font-bold text-white">2</div>
+        <h3 class="text-lg font-semibold">Paint the selection</h3>
+        <p class="mt-2 text-sm leading-relaxed text-gray-600">Brush over the person or object you want to remove. Use the eraser to fix mistakes.</p>
+      </div>
+      <div class="rounded-xl border border-gray-200 bg-white p-6">
+        <div class="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-blue-600 text-lg font-bold text-white">3</div>
+        <h3 class="text-lg font-semibold">Remove &amp; download</h3>
+        <p class="mt-2 text-sm leading-relaxed text-gray-600">LaMa AI reconstructs the background. Download the result as PNG.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AdSense placeholder: between sections -->
+<div class="mx-auto max-w-6xl px-4 py-8 sm:px-6" aria-label="Advertisement">
+  <p class="mb-2 text-center text-[11px] font-medium uppercase tracking-widest text-gray-400">Advertisement</p>
+  <div id="ads-between-sections" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" class="flex min-h-[250px] items-center justify-center rounded-xl border border-dashed border-gray-300 bg-gray-50 text-sm text-gray-400">
+    AdSense placeholder (between sections)
+    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
+  </div>
+</div>
+
+<!-- Features -->
+<section id="features" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <h2 class="text-center text-3xl font-bold">Features</h2>
+  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">LaMa AI Inpainting</h3><p class="mt-1.5 text-sm text-gray-600">Open-source LaMa model reconstructs the painted area realistically.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Mobile Friendly</h3><p class="mt-1.5 text-sm text-gray-600">Paint with your finger on phones and tablets. Touch-optimized canvas.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">No Signup</h3><p class="mt-1.5 text-sm text-gray-600">No accounts, no login, no image history. Use it anonymously.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Temporary Storage</h3><p class="mt-1.5 text-sm text-gray-600">Images are processed briefly and deleted automatically after 15 minutes.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Brush &amp; Eraser</h3><p class="mt-1.5 text-sm text-gray-600">Adjustable brush size, undo, and clear tools for precise selections.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Free to Use</h3><p class="mt-1.5 text-sm text-gray-600">Completely free. Supported by non-intrusive advertisements.</p></div>
+  </div>
+</section>
+
+<!-- AdSense placeholder: near FAQ -->
+<div class="mx-auto max-w-6xl px-4 sm:px-6" aria-label="Advertisement">
+  <p class="mb-2 text-center text-[11px] font-medium uppercase tracking-widest text-gray-400">Advertisement</p>
+  <div id="ads-near-faq" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" class="flex min-h-[250px] items-center justify-center rounded-xl border border-dashed border-gray-300 bg-gray-50 text-sm text-gray-400">
+    AdSense placeholder (near FAQ)
+    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="REPLACE_WITH_ADSENSE_SLOT_ID" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <h2 class="text-center text-3xl font-bold">Frequently Asked Questions</h2>
+  <div class="mt-10 grid gap-5 md:grid-cols-2">
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Is it really free?</h3><p class="mt-1.5 text-sm text-gray-600">Yes. The tool is free to use and supported by advertisements.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">What file types are supported?</h3><p class="mt-1.5 text-sm text-gray-600">JPG, JPEG, PNG and WebP images up to 15 MB.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Are my images stored?</h3><p class="mt-1.5 text-sm text-gray-600">No. Images are kept temporarily and deleted automatically after 15 minutes. No accounts or history.</p></div>
+    <div class="rounded-xl border border-gray-200 p-5"><h3 class="font-semibold text-blue-600">Can I undo a stroke?</h3><p class="mt-1.5 text-sm text-gray-600">Yes. Use Undo to remove the last brush stroke, or Clear to start over.</p></div>
+  </div>
+  <div class="mt-10 text-center">
+    <a href="/editor" class="inline-block rounded-xl bg-blue-600 px-7 py-3.5 font-semibold text-white hover:bg-blue-700">Try it now &mdash; it's free</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-gray-200">
+  <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-10 text-center sm:px-6">
+    <div class="text-xl font-extrabold">AI<span class="text-blue-600">Remover</span></div>
+    <nav class="flex flex-wrap justify-center gap-5 text-sm text-gray-500">
+      <a href="/privacy" class="hover:text-blue-600">Privacy Policy</a>
+      <a href="/terms" class="hover:text-blue-600">Terms of Service</a>
+      <a href="mailto:contact@example.com" class="hover:text-blue-600">Contact</a>
+    </nav>
+    <p class="text-sm text-gray-400">&copy; 2026 AI Object Remover. Free AI image inpainting powered by LaMa.</p>
+  </div>
+</footer>
+{% endblock %}
+{% block scripts %}<script src="/static/js/main.js"></script>{% endblock %}
